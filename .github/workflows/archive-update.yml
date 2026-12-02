@@ -1,9 +1,10 @@
 name: Update previous-week archives
 
 on:
-  schedule:
-    # GitHub cron is UTC. Runs Monday at 12:00 and 21:00 UTC.
-    - cron: "0 12,21 * * 1"
+  # Automatic runs paused at the owner's request on 2026-12-02.
+  # Restore these two lines to resume (UTC, Mondays at 12:00 and 21:00):
+  # schedule:
+  #   - cron: "0 12,21 * * 1"
   workflow_dispatch:
     inputs:
       date:

@@ -1,9 +1,10 @@
 name: Refresh upcoming events
 
 on:
-  schedule:
-    # Runs hourly at minute 7 UTC, before the model refresh jobs at minute 23.
-    - cron: "7 * * * *"
+  # Automatic runs paused at the owner's request on 2026-12-02.
+  # Restore these two lines to resume (UTC, hourly at minute 7):
+  # schedule:
+  #   - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
       season:

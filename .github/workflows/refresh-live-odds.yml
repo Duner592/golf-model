@@ -1,8 +1,10 @@
 name: Refresh live odds
 
 on:
-  schedule:
-    - cron: "*/5 * * * *"
+  # Automatic runs paused at the owner's request on 2026-12-02.
+  # Restore these two lines to resume (UTC, every 5 minutes):
+  # schedule:
+  #   - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:

@@ -1,9 +1,10 @@
 name: Fetch actual results
 
 on:
-  schedule:
-    # Runs once a day at 02:17 UTC.
-    - cron: "17 2 * * *"
+  # Automatic runs paused at the owner's request on 2026-12-02.
+  # Restore these two lines to resume (UTC, daily at 02:17):
+  # schedule:
+  #   - cron: "17 2 * * *"
   workflow_dispatch:
     inputs:
       year:

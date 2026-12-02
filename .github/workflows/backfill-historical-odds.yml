@@ -1,9 +1,10 @@
 name: Backfill historical odds
 
 on:
-  schedule:
-    # Small, deliberately slow batches until the archive is complete.
-    - cron: "17 */2 * * *"
+  # Automatic runs paused at the owner's request on 2026-12-02.
+  # Restore these two lines to resume (UTC, small batches every 2 hours):
+  # schedule:
+  #   - cron: "17 */2 * * *"
   workflow_dispatch:
     inputs:
       max_events:

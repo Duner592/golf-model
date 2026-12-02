@@ -1,13 +1,12 @@
 name: Scheduled model run
 
 on:
-  schedule:
-    # Runs every 2 hours Monday through Thursday so opening-day events cannot
-    # remain on the previous week's published assets.
-    # Avoiding minute 0 reduces the chance of queue delays on GitHub-hosted runners.
-    # Full runs also refresh archive/<year>/<event>/final during 18:00–24:00
-    # course-local time the day before play. The capture code rejects late runs.
-    - cron: "23 */2 * * 1-4"
+  # Automatic runs paused at the owner's request on 2026-12-02.
+  # Restore these two lines to resume (UTC, every 2 hours Monday–Thursday):
+  # schedule:
+  #   - cron: "23 */2 * * 1-4"
+  # Full runs capture final snapshots during 18:00–24:00 course-local time
+  # the day before play; the capture code rejects late runs.
   workflow_dispatch:
     inputs:
       tour:
